@@ -8,8 +8,10 @@ I build applied machine learning prototypes for medical imaging and digital paym
   <a href="#featured-projects"><strong>Projects</strong></a> &nbsp;·&nbsp;
   <a href="#try-a-scam-spotting-challenge"><strong>Try a challenge</strong></a> &nbsp;·&nbsp;
   <a href="#tools"><strong>Toolkit</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Ashwant-Alt?tab=overview#year-list"><strong>GitHub activity</strong></a>
+  <a href="#github-activity"><strong>GitHub activity</strong></a>
 </p>
+
+![Animated cyan circuit divider](assets/circuit-divider.gif)
 
 ## Featured projects
 
@@ -30,7 +32,7 @@ A research prototype for exploring brain MRI scans. It includes a 3D viewer with
 
 </details>
 
-### UPI Scam Early-Warning Coach · SVCE 24-hour hackathon
+[![UPI Scam Early-Warning Coach · SVCE 24-hour hackathon](assets/upi-card.png)](#try-a-scam-spotting-challenge)
 My team built a voice-enabled prototype that flags risky UPI payments and explains warning signs in Tamil, English, and Hindi. We designed the interface for first-time and older users.
 
 ## Try a scam-spotting challenge
@@ -49,7 +51,15 @@ The request for a PIN is the warning sign. A UPI PIN authorizes a payment. You d
 - **Association of Computer Engineers (ACE), SVCE** · Executive Member
 - **Supervised Machine Learning: Regression and Classification** · Completed Andrew Ng’s course on Coursera
 
+![Animated cyan circuit divider](assets/circuit-divider.gif)
+
 ## Tools
+
+![Neon toolkit panel with machine learning and application development tools](assets/toolkit-panel.png)
 
 **Machine learning** · Python · PyTorch · MONAI · TensorFlow · Keras  
 **Application development** · Streamlit · Firebase · SQL · Git
+
+## GitHub activity
+
+[View contribution calendar](https://github.com/Ashwant-Alt?tab=overview#year-list) · [Browse repositories](https://github.com/Ashwant-Alt?tab=repositories)
