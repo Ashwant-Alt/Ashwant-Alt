@@ -1,0 +1,72 @@
+<svg width="768" height="206" viewBox="0 0 768 206" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+<title id="title">BrainLens · Local MRI viewer · Watch the 65-second demo</title>
+<defs>
+<linearGradient id="space" x1="0" y1="0" x2="1" y2=".45">
+ <stop stop-color="#071525"/><stop offset=".6" stop-color="#0B1932"/><stop offset="1" stop-color="#100F29"/>
+</linearGradient>
+<radialGradient id="polar"><stop stop-color="#175F9E" stop-opacity=".44"/><stop offset="1" stop-color="#2560D0" stop-opacity="0"/></radialGradient>
+<radialGradient id="violet"><stop stop-color="#7349E4" stop-opacity=".31"/><stop offset="1" stop-color="#462396" stop-opacity="0"/></radialGradient>
+<radialGradient id="aqua"><stop stop-color="#20FBD7" stop-opacity=".32"/><stop offset="1" stop-color="#156EEF" stop-opacity="0"/></radialGradient>
+<radialGradient id="star"><stop stop-color="#CAFAFF"/><stop offset=".22" stop-color="#55DCFF" stop-opacity=".61"/><stop offset="1" stop-color="#1778EF" stop-opacity="0"/></radialGradient>
+<linearGradient id="field"><stop stop-color="#5CF8DA"/><stop offset=".45" stop-color="#3BC9FF"/><stop offset="1" stop-color="#AC8EFF"/></linearGradient>
+<linearGradient id="strokes" x1="0" y1="0" x2=".9" y2=".72">
+ <stop stop-color="#1E86FB"/><stop offset=".26" stop-color="#8FB0FF"/><stop offset=".54" stop-color="#D19BFF"/><stop offset=".78" stop-color="#40A3FE"/><stop offset="1" stop-color="#5BF4D8"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#29637C"/><stop offset=".5" stop-color="#23365B"/><stop offset="1" stop-color="#474178"/></linearGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FD2FF" opacity=".16"/></pattern>
+<clipPath id="rect"><rect width="768" height="206" rx="22"/></clipPath></defs>
+<g clip-path="url(#rect)" font-family="Segoe UI, Arial, Helvetica, DejaVu Sans, sans-serif">
+ <rect width="100%" height="100%" fill="url(#space)"/>
+ <ellipse cx="570" cy="103" rx="365" ry="242" fill="url(#polar)" opacity=".84"/>
+ <rect x="340" width="530" height="100%" fill="url(#grid)"/>
+ <g transform="translate(570 103) scale(0.91)">
+  <g fill="none" stroke="#8FC7FF" opacity=".27" stroke-width="1">
+    <path d="M-340 -85l680 -65" stroke-dasharray="2 9"/><path d="M-340 -69l680 -65" stroke-dasharray="2 9"/><path d="M-340 -53l680 -65" stroke-dasharray="2 9"/><path d="M-340 -37l680 -65" stroke-dasharray="2 9"/><path d="M-340 -21l680 -65" stroke-dasharray="2 9"/><path d="M-340 -5l680 -65" stroke-dasharray="2 9"/><path d="M-340 11l680 -65" stroke-dasharray="2 9"/><path d="M-340 27l680 -65" stroke-dasharray="2 9"/><path d="M-340 43l680 -65" stroke-dasharray="2 9"/><path d="M-340 59l680 -65" stroke-dasharray="2 9"/><path d="M-340 75l680 -65" stroke-dasharray="2 9"/><path d="M-340 91l680 -65" stroke-dasharray="2 9"/>
+  </g>
+  <g transform="translate(-102 10) matrix(1.03 .27 0 1.1 0 0)">
+      <rect width="110" height="110" x="-55" y="-55" fill="#091D3B" fill-opacity=".83" stroke="#63E2FF" stroke-width="1.5" rx="7"/>
+      <path d="M-46-36v-10h10M46 36v10H36" stroke="#63E2FF" stroke-width="2" fill="none"/>
+      <path d="M-10 -30H10M-15 -27H15M-18 -24H18M-21 -21H20M-23 -18H23M-24 -15H24M-26 -12H26M-27 -9H27M-27 -6H27M-28 -3H28M-28 0H28M-28 3H28M-27 6H27M-27 9H27M-26 12H26M-24 15H24M-22 18H22M-21 21H20M-18 24H18M-15 27H15M-10 30H10" fill="none" stroke="#63E2FF" stroke-width="2.18" opacity="0.3"/><path d="M-10 -30H9M-11 -27H11M-18 -24H17M-19 -21H18M-20 -18H20M-24 -15H24M-26 -12H25M-26 -9H25M-25 -6H25M-23 -3H23M-23 0H22M-24 3H25M-26 6H26M-26 9H25M-26 12H25M-22 15H22M-20 18H19M-19 21H18M-17 24H16M-12 27H11M-10 30H9" fill="none" stroke="#63E2FF" stroke-width="2.18" opacity="0.136"/><path d="M-5 -24H3M-17 -21H16M-17 -18H17M-15 -15H15M-23 -12H23M-23 -9H23M-21 -6H21M-21 -3H20M-21 0H20M-21 3H20M-23 6H23M-24 9H24M-15 12H22M-18 15H17M-18 18H17M-17 21H16M-5 24H4" fill="none" stroke="#63E2FF" stroke-width="2.18" opacity="0.136"/><path d="M-3 -21H2M-5 -18H4M-11 -15H10M-12 -12H11M-13 -9H12M-16 -6H16M-19 -3H18M-19 0H18M-18 3H17M-14 6H13M-13 9H12M-12 12H11M-10 15H10M-5 18H3M-3 21H2" fill="none" stroke="#63E2FF" stroke-width="2.18" opacity="0.136"/><path d="M-10 -12H9M-10 -9H9M-7 -6H7M-5 -3H15M-16 0H15M-6 3H5M-11 6H9M-11 9H9M-10 12H9" fill="none" stroke="#63E2FF" stroke-width="2.18" opacity="0.136"/><path d="M-2 -3H1M-3 0H1" fill="none" stroke="#63E2FF" stroke-width="2.18" opacity="0.136"/>
+      <path stroke="#63E2FF" opacity=".51" stroke-dasharray="3 4" d="M-46 0H46 M0 -46V46"/>
+      <circle r="2.2" fill="#EEF8FF"/>
+   </g><g transform="translate(-51 5) matrix(1.03 .27 0 1.1 0 0)">
+      <rect width="110" height="110" x="-55" y="-55" fill="#091D3B" fill-opacity=".83" stroke="#2EE3CE" stroke-width="1.5" rx="7"/>
+      <path d="M-46-36v-10h10M46 36v10H36" stroke="#2EE3CE" stroke-width="2" fill="none"/>
+      <path d="M-11 -36H11M-14 -33H14M-20 -30H20M-23 -27H23M-24 -24H26M-27 -21H27M-29 -18H29M-30 -15H30M-30 -12H30M-31 -9H32M-33 -6H33M-33 -3H33M-33 0H33M-33 3H33M-33 6H33M-31 9H31M-31 12H30M-30 15H30M-29 18H29M-27 21H27M-26 24H26M-23 27H23M-20 30H20M-15 33H15M-11 36H11" fill="none" stroke="#2EE3CE" stroke-width="2.18" opacity="0.3"/><path d="M-9 -36H8M-12 -33H11M-14 -30H13M-21 -27H21M-22 -24H21M-22 -21H22M-26 -18H28M-28 -15H28M-29 -12H28M-29 -9H28M-31 -6H31M-33 -3H32M-33 0H33M-32 3H32M-30 6H29M-29 9H28M-29 12H28M-28 15H29M-24 18H29M-22 21H22M-22 24H22M-22 27H23M-14 30H20M-12 33H11M-4 36H3" fill="none" stroke="#2EE3CE" stroke-width="2.18" opacity="0.136"/><path d="M-10 -33H9M-12 -30H10M-16 -27H15M-19 -24H18M-20 -21H19M-22 -18H22M-26 -15H25M-27 -12H26M-27 -9H26M-27 -6H28M-29 -3H30M-31 0H31M-28 3H29M-28 6H27M-27 9H26M-27 12H26M-25 15H25M-21 18H21M-20 21H19M-19 24H19M-14 27H13M-12 30H10M-9 33H8" fill="none" stroke="#2EE3CE" stroke-width="2.18" opacity="0.136"/><path d="M5 -30H7M-7 -27H7M-17 -24H16M-19 -21H18M-19 -18H18M-22 -15H22M-25 -12H24M-25 -9H25M-24 -6H24M-22 -3H21M-22 0H21M-23 3H23M-25 6H25M-26 9H25M-25 12H24M-21 15H20M-19 18H18M-19 21H18M-15 24H15M-10 27H9M-9 30H8" fill="none" stroke="#2EE3CE" stroke-width="2.18" opacity="0.136"/><path d="M-4 -24H2M-15 -21H15M-15 -18H15M-14 -15H13M-14 -12H21M-15 -9H22M-19 -6H19M-20 -3H19M-20 0H19M-20 3H19M-17 6H21M-14 9H23M-14 12H13M-15 15H15M-17 18H16M-5 21H15M-3 24H2" fill="none" stroke="#2EE3CE" stroke-width="2.18" opacity="0.136"/><path d="M-2 -21H1M-3 -18H2M-10 -15H9M-12 -12H10M-12 -9H11M-14 -6H14M-18 -3H17M-18 0H17M-16 3H16M-13 6H12M-12 9H11M-12 12H10M-6 15H6M-4 18H2M-2 21H1" fill="none" stroke="#2EE3CE" stroke-width="2.18" opacity="0.136"/><path d="M-9 -12H8M-9 -9H8M-2 -6H1M-4 -3H3M-4 0H3M-4 3H3M-9 6H8M-10 9H9M6 12H7" fill="none" stroke="#2EE3CE" stroke-width="2.18" opacity="0.136"/>
+      <path stroke="#2EE3CE" opacity=".51" stroke-dasharray="3 4" d="M-46 0H46 M0 -46V46"/>
+      <circle r="2.2" fill="#EEF8FF"/>
+   </g><g transform="translate(0 0) matrix(1.03 .27 0 1.1 0 0)">
+      <rect width="110" height="110" x="-55" y="-55" fill="#091D3B" fill-opacity=".83" stroke="#AC9BFF" stroke-width="1.5" rx="7"/>
+      <path d="M-46-36v-10h10M46 36v10H36" stroke="#AC9BFF" stroke-width="2" fill="none"/>
+      <path d="M-7 -39H7M-15 -36H15M-19 -33H19M-23 -30H23M-25 -27H25M-27 -24H27M-29 -21H29M-31 -18H31M-32 -15H32M-31 -12H33M-33 -9H34M-34 -6H34M-34 -3H34M-34 0H34M-34 3H34M-34 6H34M-32 9H34M-32 12H33M-32 15H32M-31 18H31M-29 21H29M-27 24H27M-25 27H25M-23 30H23M-19 33H19M-15 36H15M-6 39H5" fill="none" stroke="#AC9BFF" stroke-width="2.18" opacity="0.3"/><path d="M-2 -39H1M-11 -36H10M-13 -33H12M-23 -30H23M-23 -27H23M-23 -24H23M-24 -21H29M-30 -18H30M-29 -15H29M-29 -12H29M-30 -9H30M-33 -6H33M-34 -3H33M-34 0H33M-34 3H33M-31 6H31M-30 9H29M-30 12H29M-30 15H30M-31 18H31M-24 21H29M-24 24H25M-25 27H24M-23 30H23M-14 33H13M-10 36H11M-3 39H2" fill="none" stroke="#AC9BFF" stroke-width="2.18" opacity="0.136"/><path d="M-11 -33H10M-13 -30H12M-19 -27H18M-21 -24H20M-21 -21H21M-24 -18H25M-27 -15H27M-28 -12H27M-28 -9H27M-29 -6H29M-32 -3H32M-33 0H32M-31 3H31M-29 6H28M-28 9H27M-28 12H27M-27 15H27M-23 18H22M-21 21H21M-21 24H20M-16 27H20M-13 30H12M-11 33H10" fill="none" stroke="#AC9BFF" stroke-width="2.18" opacity="0.136"/><path d="M6 -33H7M-11 -30H9M-12 -27H12M-19 -24H18M-20 -21H19M-21 -18H20M-25 -15H24M-26 -12H25M-27 -9H26M-26 -6H26M-23 -3H28M-23 0H29M-25 3H26M-27 6H26M-27 9H26M-26 12H25M-23 15H23M-21 18H20M-20 21H19M-18 24H17M-12 27H11M-11 30H9" fill="none" stroke="#AC9BFF" stroke-width="2.18" opacity="0.136"/><path d="M-5 -24H15M-18 -21H17M-18 -18H17M-16 -15H19M-24 -12H23M-24 -9H24M-22 -6H22M-21 -3H20M-21 0H20M-21 3H21M-24 6H23M-25 9H24M-23 12H23M-18 15H18M-19 18H17M-18 21H17M-6 24H5M5 27H7" fill="none" stroke="#AC9BFF" stroke-width="2.18" opacity="0.136"/><path d="M-2 -24H0M-4 -21H2M-6 -18H5M-12 -15H11M-13 -12H12M-14 -9H12M-17 -6H17M-19 -3H18M-19 0H18M-19 3H18M-15 6H14M-13 9H12M-13 12H12M-12 15H12M-5 18H15M-4 21H2" fill="none" stroke="#AC9BFF" stroke-width="2.18" opacity="0.136"/><path d="M-11 -12H9M-11 -9H10M-10 -6H10M-16 -3H16M-17 0H16M-7 3H14M-11 6H10M-11 9H10M-10 12H9M-2 18H0" fill="none" stroke="#AC9BFF" stroke-width="2.18" opacity="0.136"/>
+      <path stroke="#AC9BFF" opacity=".51" stroke-dasharray="3 4" d="M-46 0H46 M0 -46V46"/>
+      <circle r="2.2" fill="#EEF8FF"/>
+   </g><g transform="translate(51 -5) matrix(1.03 .27 0 1.1 0 0)">
+      <rect width="110" height="110" x="-55" y="-55" fill="#091D3B" fill-opacity=".83" stroke="#81AFFF" stroke-width="1.5" rx="7"/>
+      <path d="M-46-36v-10h10M46 36v10H36" stroke="#81AFFF" stroke-width="2" fill="none"/>
+      <path d="M-11 -36H11M-14 -33H14M-20 -30H20M-23 -27H23M-24 -24H26M-27 -21H27M-29 -18H29M-30 -15H30M-30 -12H30M-31 -9H32M-33 -6H33M-33 -3H33M-33 0H33M-33 3H33M-33 6H33M-31 9H31M-31 12H30M-30 15H30M-29 18H29M-27 21H27M-26 24H26M-23 27H23M-20 30H20M-15 33H15M-11 36H11" fill="none" stroke="#81AFFF" stroke-width="2.18" opacity="0.3"/><path d="M-9 -36H8M-12 -33H11M-14 -30H13M-21 -27H21M-22 -24H21M-22 -21H22M-26 -18H28M-28 -15H28M-29 -12H28M-29 -9H28M-31 -6H31M-33 -3H32M-33 0H33M-32 3H32M-30 6H29M-29 9H28M-29 12H28M-28 15H29M-24 18H29M-22 21H22M-22 24H22M-22 27H23M-14 30H20M-12 33H11M-4 36H3" fill="none" stroke="#81AFFF" stroke-width="2.18" opacity="0.136"/><path d="M-10 -33H9M-12 -30H10M-16 -27H15M-19 -24H18M-20 -21H19M-22 -18H22M-26 -15H25M-27 -12H26M-27 -9H26M-27 -6H28M-29 -3H30M-31 0H31M-28 3H29M-28 6H27M-27 9H26M-27 12H26M-25 15H25M-21 18H21M-20 21H19M-19 24H19M-14 27H13M-12 30H10M-9 33H8" fill="none" stroke="#81AFFF" stroke-width="2.18" opacity="0.136"/><path d="M5 -30H7M-7 -27H7M-17 -24H16M-19 -21H18M-19 -18H18M-22 -15H22M-25 -12H24M-25 -9H25M-24 -6H24M-22 -3H21M-22 0H21M-23 3H23M-25 6H25M-26 9H25M-25 12H24M-21 15H20M-19 18H18M-19 21H18M-15 24H15M-10 27H9M-9 30H8" fill="none" stroke="#81AFFF" stroke-width="2.18" opacity="0.136"/><path d="M-4 -24H2M-15 -21H15M-15 -18H15M-14 -15H13M-14 -12H21M-15 -9H22M-19 -6H19M-20 -3H19M-20 0H19M-20 3H19M-17 6H21M-14 9H23M-14 12H13M-15 15H15M-17 18H16M-5 21H15M-3 24H2" fill="none" stroke="#81AFFF" stroke-width="2.18" opacity="0.136"/><path d="M-2 -21H1M-3 -18H2M-10 -15H9M-12 -12H10M-12 -9H11M-14 -6H14M-18 -3H17M-18 0H17M-16 3H16M-13 6H12M-12 9H11M-12 12H10M-6 15H6M-4 18H2M-2 21H1" fill="none" stroke="#81AFFF" stroke-width="2.18" opacity="0.136"/><path d="M-9 -12H8M-9 -9H8M-2 -6H1M-4 -3H3M-4 0H3M-4 3H3M-9 6H8M-10 9H9M6 12H7" fill="none" stroke="#81AFFF" stroke-width="2.18" opacity="0.136"/>
+      <path stroke="#81AFFF" opacity=".51" stroke-dasharray="3 4" d="M-46 0H46 M0 -46V46"/>
+      <circle r="2.2" fill="#EEF8FF"/>
+   </g><g transform="translate(102 -10) matrix(1.03 .27 0 1.1 0 0)">
+      <rect width="110" height="110" x="-55" y="-55" fill="#091D3B" fill-opacity=".83" stroke="#D9B8FF" stroke-width="1.5" rx="7"/>
+      <path d="M-46-36v-10h10M46 36v10H36" stroke="#D9B8FF" stroke-width="2" fill="none"/>
+      <path d="M-10 -30H10M-15 -27H15M-18 -24H18M-21 -21H20M-23 -18H23M-24 -15H24M-26 -12H26M-27 -9H27M-27 -6H27M-28 -3H28M-28 0H28M-28 3H28M-27 6H27M-27 9H27M-26 12H26M-24 15H24M-22 18H22M-21 21H20M-18 24H18M-15 27H15M-10 30H10" fill="none" stroke="#D9B8FF" stroke-width="2.18" opacity="0.3"/><path d="M-10 -30H9M-11 -27H11M-18 -24H17M-19 -21H18M-20 -18H20M-24 -15H24M-26 -12H25M-26 -9H25M-25 -6H25M-23 -3H23M-23 0H22M-24 3H25M-26 6H26M-26 9H25M-26 12H25M-22 15H22M-20 18H19M-19 21H18M-17 24H16M-12 27H11M-10 30H9" fill="none" stroke="#D9B8FF" stroke-width="2.18" opacity="0.136"/><path d="M-5 -24H3M-17 -21H16M-17 -18H17M-15 -15H15M-23 -12H23M-23 -9H23M-21 -6H21M-21 -3H20M-21 0H20M-21 3H20M-23 6H23M-24 9H24M-15 12H22M-18 15H17M-18 18H17M-17 21H16M-5 24H4" fill="none" stroke="#D9B8FF" stroke-width="2.18" opacity="0.136"/><path d="M-3 -21H2M-5 -18H4M-11 -15H10M-12 -12H11M-13 -9H12M-16 -6H16M-19 -3H18M-19 0H18M-18 3H17M-14 6H13M-13 9H12M-12 12H11M-10 15H10M-5 18H3M-3 21H2" fill="none" stroke="#D9B8FF" stroke-width="2.18" opacity="0.136"/><path d="M-10 -12H9M-10 -9H9M-7 -6H7M-5 -3H15M-16 0H15M-6 3H5M-11 6H9M-11 9H9M-10 12H9" fill="none" stroke="#D9B8FF" stroke-width="2.18" opacity="0.136"/><path d="M-2 -3H1M-3 0H1" fill="none" stroke="#D9B8FF" stroke-width="2.18" opacity="0.136"/>
+      <path stroke="#D9B8FF" opacity=".51" stroke-dasharray="3 4" d="M-46 0H46 M0 -46V46"/>
+      <circle r="2.2" fill="#EEF8FF"/>
+   </g>
+  <path d="M-230 21 L229 -21" stroke="#B6FFF7" opacity=".48" stroke-dasharray="5 4" fill="none"/>
+  <g transform="translate(-200 18)"><circle r="15" fill="url(#star)"/><circle r="3" fill="#D5FAFF"/></g><g transform="translate(200 -18)"><circle r="15" fill="url(#star)"/><circle r="3" fill="#D5FAFF"/></g>
+ </g>
+ <g transform="translate(36 0)">
+  <text x="0" y="50" fill="#97E8FF" font-family="Consolas, SFMono-Regular, Liberation Mono, monospace" font-weight="bold" font-size="21" letter-spacing="2.8">LOCAL MRI VIEWER</text>
+  <text x="-2" y="109" fill="#F0F7FF" font-size="57" font-weight="700" letter-spacing="-2.2">BrainLens</text>
+  <g transform="translate(0 156)">
+    <circle cx="17" cy="0" r="17" fill="#78EFD7"/>
+    <path d="M13 -8L25 0L13 8Z" fill="#0B2332"/>
+    <text x="49" y="8" font-weight="600" fill="#B5FFEF" font-size="25">Watch the demo</text>
+    <path d="M257 -10V11" stroke="#6883A8" stroke-width="1.5"/>
+    <text x="276" y="8" fill="#BAD0ED" font-size="23" font-family="Consolas, SFMono-Regular, Liberation Mono, monospace">1:05</text>
+  </g>
+ </g></g>
+<rect x="1" y="1" width="766" height="204" rx="21" fill="none" stroke="url(#rim)" stroke-width="2"/>
+</svg>

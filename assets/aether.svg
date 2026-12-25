@@ -1,0 +1,53 @@
+<svg width="1120" height="216" viewBox="0 0 1120 216" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+<title id="title">AETHER OS · Experimental Linux system · Explore the selective repair example</title>
+<defs>
+<linearGradient id="space" x1="0" y1="0" x2="1" y2=".45">
+ <stop stop-color="#071525"/><stop offset=".6" stop-color="#0B1932"/><stop offset="1" stop-color="#100F29"/>
+</linearGradient>
+<radialGradient id="polar"><stop stop-color="#175F9E" stop-opacity=".44"/><stop offset="1" stop-color="#2560D0" stop-opacity="0"/></radialGradient>
+<radialGradient id="violet"><stop stop-color="#7349E4" stop-opacity=".31"/><stop offset="1" stop-color="#462396" stop-opacity="0"/></radialGradient>
+<radialGradient id="aqua"><stop stop-color="#20FBD7" stop-opacity=".32"/><stop offset="1" stop-color="#156EEF" stop-opacity="0"/></radialGradient>
+<radialGradient id="star"><stop stop-color="#CAFAFF"/><stop offset=".22" stop-color="#55DCFF" stop-opacity=".61"/><stop offset="1" stop-color="#1778EF" stop-opacity="0"/></radialGradient>
+<linearGradient id="field"><stop stop-color="#5CF8DA"/><stop offset=".45" stop-color="#3BC9FF"/><stop offset="1" stop-color="#AC8EFF"/></linearGradient>
+<linearGradient id="strokes" x1="0" y1="0" x2=".9" y2=".72">
+ <stop stop-color="#1E86FB"/><stop offset=".26" stop-color="#8FB0FF"/><stop offset=".54" stop-color="#D19BFF"/><stop offset=".78" stop-color="#40A3FE"/><stop offset="1" stop-color="#5BF4D8"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#29637C"/><stop offset=".5" stop-color="#23365B"/><stop offset="1" stop-color="#474178"/></linearGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FD2FF" opacity=".16"/></pattern>
+<clipPath id="rect"><rect width="1120" height="216" rx="22"/></clipPath></defs>
+<g clip-path="url(#rect)" font-family="Segoe UI, Arial, Helvetica, DejaVu Sans, sans-serif">
+  <rect width="100%" height="100%" fill="url(#space)"/>
+  <rect x="605" width="530" height="100%" fill="url(#grid)" opacity=".9"/>
+  
+  <g transform="translate(835 108) scale(1)">
+   <ellipse rx="311" ry="246" fill="url(#violet)"/>
+   <g fill="none" stroke="#9885E7" stroke-width="1.15" opacity=".42">
+    <path d="M-262 -61h51l39 23H170l37 -23h53" stroke-dasharray="4 4"/><path d="M-262 -32h51l39 23H170l37 -23h53" stroke-dasharray="4 4"/><path d="M-262 -3h51l39 23H170l37 -23h53" stroke-dasharray="4 4"/><path d="M-262 26h51l39 23H170l37 -23h53" stroke-dasharray="4 4"/>
+   </g>
+   <g transform="translate(-210 -32)"><circle r="15" fill="url(#star)"/><circle r="3" fill="#D5FAFF"/></g><g transform="translate(208 26)"><circle r="15" fill="url(#star)"/><circle r="3" fill="#D5FAFF"/></g>
+   <g transform="translate(0 32)"><path d="M-154 -4L-8 -53Q0 -56 8 -53L154 -4Q165 0 154 5L8 57Q0 60 -8 57L-154 5Q-165 0 -154 -4Z" stroke="#507DBD" stroke-width="1.8" fill="#102143"/>
+   <path d="M-134 0L0 -46L134 0L0 46Z" fill="none" stroke="#84A8FF" stroke-opacity=".5" stroke-dasharray="3 3"/></g><g transform="translate(0 9)"><path d="M-154 -4L-8 -53Q0 -56 8 -53L154 -4Q165 0 154 5L8 57Q0 60 -8 57L-154 5Q-165 0 -154 -4Z" stroke="#60E6F8" stroke-width="1.8" fill="#0E3553"/>
+   <path d="M-134 0L0 -46L134 0L0 46Z" fill="none" stroke="#56EBDE" stroke-opacity=".5" stroke-dasharray="3 3"/></g><g transform="translate(0 -14)"><path d="M-154 -4L-8 -53Q0 -56 8 -53L154 -4Q165 0 154 5L8 57Q0 60 -8 57L-154 5Q-165 0 -154 -4Z" stroke="#BBACFF" stroke-width="1.8" fill="#282654"/>
+   <path d="M-134 0L0 -46L134 0L0 46Z" fill="none" stroke="#BEADF7" stroke-opacity=".5" stroke-dasharray="3 3"/></g>
+   <g transform="translate(0 -31)">
+    <rect x="-78" y="-54" width="156" height="99" rx="16" fill="#131A3A" stroke="#A48EF3" stroke-width="2.4"/>
+    <path d="M-78 -29H78" stroke="#68609A" stroke-width="1.5"/>
+    <circle cx="-62" cy="-41" r="3.6" fill="#70F5DA"/>
+    <circle cx="-50" cy="-41" r="3.6" fill="#9DAFFF"/>
+    <circle cx="-38" cy="-41" r="3.6" fill="#CCACFF"/>
+    <text text-anchor="middle" x="-4" y="26" font-size="57" font-weight="bold" font-family="Consolas, SFMono-Regular, Liberation Mono, monospace" fill="#F4F4FF"><tspan fill="#6EF7D3">00</tspan>7</text>
+    <path d="M50 28H65" stroke="#D4AEFF" stroke-width="4"/>
+   </g>
+   <g transform="translate(0 67)"><circle r="16" fill="url(#star)"/><circle r="3.2" fill="#D5FAFF"/></g><g transform="translate(-154 11)"><circle r="12.5" fill="url(#star)"/><circle r="2.5" fill="#D5FAFF"/></g><g transform="translate(154 11)"><circle r="12.5" fill="url(#star)"/><circle r="2.5" fill="#D5FAFF"/></g>
+  </g>
+  <g transform="translate(56 0)">
+   <text x="0" y="51" fill="#C7B1FF" font-family="Consolas, SFMono-Regular, Liberation Mono, monospace" font-weight="bold" font-size="19" letter-spacing="2.7">EXPERIMENTAL LINUX</text>
+   <text x="-2" y="115" fill="#F3F7FF" font-size="59" font-weight="700" letter-spacing="-.8">AETHER OS</text>
+   <g transform="translate(0 163)">
+    <circle cx="17" r="17" fill="#CEB7FF"/>
+    <path d="M9 0H25M18 -7L25 0L18 7" fill="none" stroke="#191333" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="49" y="8" font-weight="600" fill="#E6D9FF" font-size="24">Try the example</text>
+   </g>
+  </g></g>
+<rect x="1" y="1" width="1118" height="214" rx="21" fill="none" stroke="url(#rim)" stroke-width="2"/>
+</svg>

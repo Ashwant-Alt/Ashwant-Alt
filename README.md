@@ -1,65 +1,58 @@
-![Ashwant Prabahar — AI & Data Science, applied machine learning and computer vision](assets/ashwant-cyber-banner.gif)
-
-**AI & Data Science student at Sri Venkateswara College of Engineering (SVCE), Chennai** · [Connect on LinkedIn](https://www.linkedin.com/in/ashwant-prabahar-830119234/)
-
-I build applied machine learning prototypes for medical imaging and digital payment safety.
-
-<p align="center">
-  <a href="#featured-projects"><strong>Projects</strong></a> &nbsp;·&nbsp;
-  <a href="#try-a-scam-spotting-challenge"><strong>Try a challenge</strong></a> &nbsp;·&nbsp;
-  <a href="#tools"><strong>Toolkit</strong></a> &nbsp;·&nbsp;
-  <a href="#github-activity"><strong>GitHub activity</strong></a>
+<p>
+  <a href="https://ashwant-after-dark.workspace-313290.chatgpt.site">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/ashwant-small.svg">
+      <img width="100%" src="./assets/ashwant.svg" alt="Visit Ashwant Prabahar’s portfolio · Software developer · Python, JavaScript, Go and Linux">
+    </picture>
+  </a>
 </p>
 
-![Animated cyan circuit divider](assets/circuit-divider.gif)
+[**Portfolio ↗**](https://ashwant-after-dark.workspace-313290.chatgpt.site) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ashwant-prabahar-830119234/) &nbsp;·&nbsp; [Repositories](https://github.com/Ashwant-Alt?tab=repositories)
 
-## Featured projects
+I build Linux tools and web apps. I study at **Sri Venkateswara College of Engineering (SVCE), Chennai**, where I’m an Executive Member of the **Association of Computer Engineers**.
 
-[![BrainLens · Brain MRI research](assets/brainlens-card.png)](https://github.com/Ashwant-Alt/brainlens-showcase)
+<p>
+  <a href="https://github.com/Ashwant-Alt/Ashwant-Alt/blob/main/AETHER.md">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/aether-small.svg">
+      <img width="100%" src="./assets/aether.svg" alt="AETHER OS · Experimental Linux system · Try the record recovery example">
+    </picture>
+  </a>
+</p>
 
-A research prototype for exploring brain MRI scans. It includes a 3D viewer with axial, coronal, and sagittal views, plus a MONAI SegResNet workflow for highlighting candidate glioma regions in compatible scans.
+**AETHER OS** is an experimental Linux system I built to explore how programs share files. When a converter turns `007` into `7`, can you recover the missing zeros without losing someone else’s edits?
 
-[Source code](https://github.com/Ashwant-Alt/brainlens-showcase) · [Setup guide](https://github.com/Ashwant-Alt/brainlens-showcase/blob/main/SETUP.md)
+[**Try the example**](https://github.com/Ashwant-Alt/Ashwant-Alt/blob/main/AETHER.md) &nbsp;·&nbsp; `Go` `Linux` `QEMU`
+
+<p>
+  <a href="https://github.com/Ashwant-Alt/brainlens-showcase#see-it-running">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/brainlens-small.svg">
+      <img width="100%" src="./assets/brainlens.svg" alt="BrainLens · Local MRI viewer · Watch the 65-second demo. Illustration from a synthetic volume.">
+    </picture>
+  </a>
+</p>
+
+I built [**BrainLens**](https://github.com/Ashwant-Alt/brainlens-showcase) to explore 3D brain MRI scans in a local web app. Open a NIfTI file, view it from three angles, adjust the contrast and save review notes. It’s a research prototype.
+
+[**Watch demo**](https://github.com/Ashwant-Alt/brainlens-showcase#see-it-running) &nbsp;·&nbsp; [Source code](https://github.com/Ashwant-Alt/brainlens-showcase/tree/main/outputs/mri-review) &nbsp;·&nbsp; [Setup](https://github.com/Ashwant-Alt/brainlens-showcase/blob/main/SETUP.md)
 
 <details>
-<summary><strong>Explore what BrainLens can do</strong></summary>
+<summary><strong>What if one scan shifts by 4 mm?</strong></summary>
 
-- **2D slice review** shows dataset-category suggestions when a compatible model is configured.
-- **3D volume review** lets you switch between axial, coronal, and sagittal views.
-- **Segmentation** uses MONAI SegResNet to highlight candidate regions in compatible, prepared scans.
+Four MRI sequences can have the same dimensions and still describe different positions in space. In one test, I keep the dimensions unchanged and shift the T2 image’s origin by 4 mm.
 
-[Watch the demo and read the evaluation limitations](https://github.com/Ashwant-Alt/brainlens-showcase#see-it-running)
+![Two equal grids. In the first, both origins line up. In the second, the T2 grid starts 4 mm to the right.](./assets/alignment.svg)
+
+Before segmentation, BrainLens checks how each image maps its grid to physical space. It rejects the shifted set before combining the files.
+
+[Read the check](https://github.com/Ashwant-Alt/brainlens-showcase/blob/93bb44ac416b4d3abc3b68320460940182f804fd/outputs/mri-review/mri_validation.py#L62-L69) &nbsp;·&nbsp; [See the test case](https://github.com/Ashwant-Alt/brainlens-showcase/blob/93bb44ac416b4d3abc3b68320460940182f804fd/outputs/mri-review/test_mri_validation.py#L50-L56)
 
 </details>
 
-[![UPI Scam Early-Warning Coach · SVCE 24-hour hackathon](assets/upi-card.png)](#try-a-scam-spotting-challenge)
-My team built a voice-enabled prototype that flags risky UPI payments and explains warning signs in Tamil, English, and Hindi. We designed the interface for first-time and older users.
+## My toolkit
 
-## Try a scam-spotting challenge
-
-Someone says they’ll send you a refund and asks you to enter your UPI PIN to receive it. What stands out?
-
-<details>
-<summary><strong>Reveal the warning sign</strong></summary>
-
-The request for a PIN is the warning sign. A UPI PIN authorizes a payment. You don’t need it to receive a refund.
-
-</details>
-
-## Community & learning
-
-- **Association of Computer Engineers (ACE), SVCE** · Executive Member
-- **Supervised Machine Learning: Regression and Classification** · Completed Andrew Ng’s course on Coursera
-
-![Animated cyan circuit divider](assets/circuit-divider.gif)
-
-## Tools
-
-![Neon toolkit panel with machine learning and application development tools](assets/toolkit-panel.png)
-
-**Machine learning** · Python · PyTorch · MONAI · TensorFlow · Keras  
-**Application development** · Streamlit · Firebase · SQL · Git
-
-## GitHub activity
-
-[View contribution calendar](https://github.com/Ashwant-Alt?tab=overview#year-list) · [Browse repositories](https://github.com/Ashwant-Alt?tab=repositories)
+**Languages** &nbsp; `Python` `JavaScript` `Go` `SQL`  
+**Web** &nbsp; `Node.js` `HTML` `CSS`  
+**App tools** &nbsp; `Streamlit` `Firebase`  
+**Systems** &nbsp; `Linux` `QEMU` `Git`

@@ -1,0 +1,54 @@
+<svg width="872" height="308" viewBox="0 0 872 308" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+<title id="title">Synthetic grids showing matching origins and a 4 mm displacement for the T2 input</title>
+<defs>
+<linearGradient id="space" x1="0" y1="0" x2="1" y2=".45">
+ <stop stop-color="#071525"/><stop offset=".6" stop-color="#0B1932"/><stop offset="1" stop-color="#100F29"/>
+</linearGradient>
+<radialGradient id="polar"><stop stop-color="#175F9E" stop-opacity=".44"/><stop offset="1" stop-color="#2560D0" stop-opacity="0"/></radialGradient>
+<radialGradient id="violet"><stop stop-color="#7349E4" stop-opacity=".31"/><stop offset="1" stop-color="#462396" stop-opacity="0"/></radialGradient>
+<radialGradient id="aqua"><stop stop-color="#20FBD7" stop-opacity=".32"/><stop offset="1" stop-color="#156EEF" stop-opacity="0"/></radialGradient>
+<radialGradient id="star"><stop stop-color="#CAFAFF"/><stop offset=".22" stop-color="#55DCFF" stop-opacity=".61"/><stop offset="1" stop-color="#1778EF" stop-opacity="0"/></radialGradient>
+<linearGradient id="field"><stop stop-color="#5CF8DA"/><stop offset=".45" stop-color="#3BC9FF"/><stop offset="1" stop-color="#AC8EFF"/></linearGradient>
+<linearGradient id="strokes" x1="0" y1="0" x2=".9" y2=".72">
+ <stop stop-color="#1E86FB"/><stop offset=".26" stop-color="#8FB0FF"/><stop offset=".54" stop-color="#D19BFF"/><stop offset=".78" stop-color="#40A3FE"/><stop offset="1" stop-color="#5BF4D8"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#29637C"/><stop offset=".5" stop-color="#23365B"/><stop offset="1" stop-color="#474178"/></linearGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FD2FF" opacity=".16"/></pattern>
+<pattern id="gray-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" stroke="#B3CAFF" fill="none" opacity=".72"/></pattern><clipPath id="rect"><rect width="872" height="308" rx="22"/></clipPath></defs>
+<g clip-path="url(#rect)" font-family="Segoe UI, Arial, Helvetica, DejaVu Sans, sans-serif">
+ <rect width="100%" height="100%" fill="url(#space)"/>
+ <path d="M436 32V276" stroke="#395278" stroke-width="1.5"/>
+ 
+ <g transform="translate(218 88)">
+  <text text-anchor="middle" y="-39" x="0" fill="#EDFAFF" font-size="31" font-weight="650">Matching origins</text>
+  <g transform="translate(-96 0)">
+    <rect width="192" height="144" fill="url(#gray-grid)" stroke="#B3CAFF" stroke-dasharray="5 3" stroke-width="2.5"/>
+    <g transform="translate(0 0)">
+      <rect width="192" height="144" fill="#52ECD4" opacity=".085"/>
+      <path d="M0 0v144M12 0v144M24 0v144M36 0v144M48 0v144M60 0v144M72 0v144M84 0v144M96 0v144M108 0v144M120 0v144M132 0v144M144 0v144M156 0v144M168 0v144M180 0v144M192 0v144M0 0h192M0 12h192M0 24h192M0 36h192M0 48h192M0 60h192M0 72h192M0 84h192M0 96h192M0 108h192M0 120h192M0 132h192M0 144h192" stroke="#52ECD4" opacity=".45" fill="none"/>
+      <path d="M0 0H192V144H0Z" fill="none" stroke="#52ECD4" stroke-width="2.5"/>
+    </g>
+    <circle r="9" fill="#112338" stroke="#B3CAFF" stroke-width="3"/>
+    <circle cx="0" r="6" fill="#52ECD4"/>
+    
+  </g>
+  <text text-anchor="middle" x="0" y="189" fill="#52ECD4" font-size="24" font-weight="600">Same grid position</text>
+ </g>
+ 
+ <g transform="translate(654 88)">
+  <text text-anchor="middle" y="-39" x="0" fill="#EDFAFF" font-size="31" font-weight="650">T2 shifted 4 mm</text>
+  <g transform="translate(-120 0)">
+    <rect width="192" height="144" fill="url(#gray-grid)" stroke="#B3CAFF" stroke-dasharray="5 3" stroke-width="2.5"/>
+    <g transform="translate(48 0)">
+      <rect width="192" height="144" fill="#FFC380" opacity=".085"/>
+      <path d="M0 0v144M12 0v144M24 0v144M36 0v144M48 0v144M60 0v144M72 0v144M84 0v144M96 0v144M108 0v144M120 0v144M132 0v144M144 0v144M156 0v144M168 0v144M180 0v144M192 0v144M0 0h192M0 12h192M0 24h192M0 36h192M0 48h192M0 60h192M0 72h192M0 84h192M0 96h192M0 108h192M0 120h192M0 132h192M0 144h192" stroke="#FFC380" opacity=".45" fill="none"/>
+      <path d="M0 0H192V144H0Z" fill="none" stroke="#FFC380" stroke-width="2.5"/>
+    </g>
+    <circle r="9" fill="#112338" stroke="#B3CAFF" stroke-width="3"/>
+    <circle cx="48" r="6" fill="#FFC380"/>
+    <path d="M0 -11V-20M48 -11V-20M0 -16H48" stroke="#FFC380" stroke-width="2"/>
+  </g>
+  <text text-anchor="middle" x="0" y="189" fill="#FFC380" font-size="24" font-weight="600">Rejected before processing</text>
+ </g></g>
+<rect x="1" y="1" width="870" height="306" rx="21" fill="none" stroke="url(#rim)" stroke-width="2"/>
+</svg>
