@@ -9,7 +9,7 @@
 
 [**Portfolio ↗**](https://ashwant-after-dark.workspace-313290.chatgpt.site) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ashwant-prabahar-830119234/) &nbsp;·&nbsp; [Repositories](https://github.com/Ashwant-Alt?tab=repositories)
 
-I build Linux tools and web apps. I study at **Sri Venkateswara College of Engineering (SVCE), Chennai**, where I’m an Executive Member of the **Association of Computer Engineers**.
+while(alive) { learn(); build(); evolve(); }
 
 <p>
   <a href="https://github.com/Ashwant-Alt/Ashwant-Alt/blob/main/AETHER.md">
