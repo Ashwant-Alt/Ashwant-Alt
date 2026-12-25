@@ -50,9 +50,23 @@ Before segmentation, BrainLens checks how each image maps its grid to physical s
 
 </details>
 
+<p>
+  <a href="https://after-the-rain.workspace-313290.chatgpt.site/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="./assets/envy-small.webp">
+      <img width="100%" src="./assets/envy.webp" alt="Play ENVY in your browser · A lantern-lit skiff approaches the stone bridge in Willowbank">
+    </picture>
+  </a>
+</p>
+
+**ENVY** turns a 3D valley into a musical instrument. Ride a horse, row under lanterns or fly over the falls on a dragon. Play a few notes, then pause to hear the valley answer.
+
+[**Play ENVY**](https://after-the-rain.workspace-313290.chatgpt.site/) &nbsp;·&nbsp; [Remix Willow Drift](https://after-the-rain.workspace-313290.chatgpt.site/#echo=1TFmATjDcgDsYEkbCcgEMnCUkEGnCRjEefDrZDzVCsYCchEUkCMmCGpC)
+
 ## My toolkit
 
 **Languages** &nbsp; `Python` `JavaScript` `Go` `SQL`  
 **Web** &nbsp; `Node.js` `HTML` `CSS`  
 **App tools** &nbsp; `Streamlit` `Firebase`  
-**Systems** &nbsp; `Linux` `QEMU` `Git`
+**Systems** &nbsp; `Linux` `QEMU` `Git`  
+**Games** &nbsp; `Godot 4.8` `GDScript`
